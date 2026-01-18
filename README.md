@@ -1,4 +1,22 @@
-## Hi there 👋
+## Hello, I'm Jaymin <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/970b424f-ba41-4b26-8daf-adb43755d893" />
+
+ _Software Engineering Student, Thammasat University_ 
+
+ ### About Me 🔍 
+ Now I'm Software Engineering 3rd Years Student at Thammasat University
+ With passion in Coding, System analyst and Designing UX/UI 🎨
+
+ _wHat i'vE learNed at TSE (Thammasat University)_ 🤓📖
+ - 🍫 Project Base developing and learning (Website/Mobile Application)
+ - 💬 Specified Software Requirements and Documentation
+ - 💽 DB (MongoDB(No SQL), MySQL, ProstgresSQL)
+ - 🖥 Programming Language (Python, Java)
+
+
+
+<br>
+   
+[![instagram](https://img.shields.io/badge/jayminqt-black?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jayminqt/)
 
 <!--
 **jayminrp/jayminrp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
