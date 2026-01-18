@@ -3,7 +3,7 @@
  _Software Engineering Student, Thammasat University_ 
 
  ### About Me 🔍 
- Now I'm Software Engineering 3rd Years Student at Thammasat University
+ Now I'm Software Engineering 3rd Years Student at Thammasat University <br>
  With passion in Coding, System analyst and Designing UX/UI 🎨
 
  _wHat i'vE learNed at TSE (Thammasat University)_ 🤓📖
