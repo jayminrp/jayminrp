@@ -1,4 +1,4 @@
-## Hello, I'm Jaymin <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/970b424f-ba41-4b26-8daf-adb43755d893" />
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/4bb27d1a-5966-4404-a8db-70a67a323fb5" />## Hello, I'm Jaymin <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/970b424f-ba41-4b26-8daf-adb43755d893" />
 
  _Software Engineering Student, Thammasat University_ 
 
@@ -6,11 +6,12 @@
  Now I'm Software Engineering 3rd Years Student at Thammasat University <br>
  With passion in Coding, System analyst and Designing UX/UI 🎨
 
- _SkiLls in SE Field_ 
- - Coding in python, java | Vibe coding
- - Basic knowledge in Database
- - SRS Documentations, System analyst (ERD, Use case Diagram)
- - Basic testing API (Postman, SwaggerUI(FastAPI))
+ _SkiLls in SE Field_ <br> 
+ - UX/UI and Wireframe Designing using Figma <br> 
+ - Coding in python, java <br>
+ - SRS Documentations, System analyst (ERD, Use case Diagram) <br> 
+ - Basic knowledge in Database <br>
+ - Basic API testing (Postman, SwaggerUI(FastAPI)) <br>
 
  _wHat i'vE learNed at TSE (Thammasat University)_ 🤓📖
  - 🍫 Project Base developing and learning (Website/Mobile Application)
