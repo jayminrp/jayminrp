@@ -1,4 +1,4 @@
-<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/4bb27d1a-5966-4404-a8db-70a67a323fb5" />## Hello, I'm Jaymin <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/970b424f-ba41-4b26-8daf-adb43755d893" />
+## Hello, I'm Jaymin <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/970b424f-ba41-4b26-8daf-adb43755d893" />
 
  _Software Engineering Student, Thammasat University_ 
 
