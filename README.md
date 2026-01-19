@@ -6,6 +6,12 @@
  Now I'm Software Engineering 3rd Years Student at Thammasat University <br>
  With passion in Coding, System analyst and Designing UX/UI 🎨
 
+ _SkiLls in SE Field_ 
+ - Coding in python, java | Vibe coding
+ - Basic knowledge in Database
+ - SRS Documentations, System analyst (ERD, Use case Diagram)
+ - Basic testing API (Postman, SwaggerUI(FastAPI))
+
  _wHat i'vE learNed at TSE (Thammasat University)_ 🤓📖
  - 🍫 Project Base developing and learning (Website/Mobile Application)
  - 💬 Specified Software Requirements and Documentation
